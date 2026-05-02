@@ -1,0 +1,48 @@
+﻿<UserControl x:Class="WoolfTech.Views.Components.LoaderComponent"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:WoolfTech.Views.Components"
+             mc:Ignorable="d" 
+             d:DesignHeight="65" d:DesignWidth="250">
+    <Border Style="{StaticResource LoaderBorderStyle}">
+
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="65"/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            
+            <ProgressBar 
+                         Maximum="{Binding Maximum}"
+                         Value="{Binding Value}"
+                         IsIndeterminate="False"
+                         Height="50"
+                         Width="50"
+                         Foreground="#4CB3D7"
+                         Background="#151515"
+                         Style="{DynamicResource RoundProgressBarStyle}"
+                         />
+
+            <StackPanel Grid.Column="1"
+                        Orientation="Vertical"
+                        VerticalAlignment="Center">
+
+                <TextBlock Text="{Binding Title}"
+                           FontSize="15"
+                           FontWeight="Medium"
+                           Foreground="White"/>
+
+                <TextBlock Text="{Binding Description}"
+                           Margin="0,5,0,0"
+                           FontSize="12"
+                           FontWeight="Medium"
+                           Foreground="#56ffffff"/>
+
+            </StackPanel>
+        </Grid>
+        
+    </Border>
+</UserControl>
