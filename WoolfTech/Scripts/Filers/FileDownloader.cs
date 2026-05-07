@@ -21,7 +21,7 @@ namespace WoolfTech.Scripts.Filers
         public event Action<long> OnDownloadProgress;
 
         //Константы для улчучшения читаемости
-        private const int URL_PREFIX_LINGTH = 30;
+        private int URL_PREFIX_LINGTH = LauncherConst.URL_PREFIX_LINGTH;
 
         //Токен отмены операций
         private CancellationTokenSource _cancellationTokenSource;
